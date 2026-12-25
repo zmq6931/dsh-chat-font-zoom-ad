@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Chat font zoom",
-    "description": "Adds A− / A+ controls to the composer toolbar that zoom the conversation text size (10–22 px), sharing the persisted text font size from Settings → General."
+    "description": "Adds A− / A+ controls to the composer toolbar that zoom the conversation text size (10–45 px). Up to 22 px it shares the persisted text font size from Settings → General; 23–45 px use a plugin override layer."
   }
 }

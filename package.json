@@ -1,7 +1,7 @@
 {
   "name": "dsh-chat-font-zoom-ad",
-  "version": "1.0.0",
-  "description": "Chat font zoom for DeepSeek Harness: A− / A+ controls in the composer toolbar that change the conversation text size (10–22 px).",
+  "version": "1.1.0",
+  "description": "Chat font zoom for DeepSeek Harness: A− / A+ controls in the composer toolbar that change the conversation text size (10–45 px, extending the host's 22 px cap).",
   "license": "MIT",
   "type": "module",
   "author": "Andy",
